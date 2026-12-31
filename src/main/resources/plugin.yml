@@ -1,0 +1,4 @@
+name: NetherLink
+version: 1.0.0
+main: dev.netherlink.NetherLink
+api-version: '1.21.11'
